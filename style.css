@@ -1,0 +1,120 @@
+html {
+  scroll-behavior: smooth;
+
+  
+}
+/* ===== Transflower Theme ===== */
+body {
+  font-family: "Poppins", sans-serif;
+  
+}
+
+/* Override Bootstrap colors */
+:root {
+  --bs-primary: #f87407;       /* blossom pink */
+  --bs-secondary: #4caf50;     /* leaf green */
+  --bs-warning: #ffeb3b;       /* sunshine yellow */
+}
+
+/* Navbar tweak */
+.navbar {
+  background-color: var(--bs-primary) !important;
+}
+.navbar .nav-link {
+  color: #fff !important;
+  font-weight: 500;
+   object-fit: 50vh ;
+}
+.navbar .nav-link:hover {
+  color: var(--bs-warning) !important;
+}
+
+/* Buttons */
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+.btn-primary:hover {
+  background-color: #c2185b;
+  border-color: #c2185b;
+}
+
+/* Cards */
+.card {
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  border-radius: 10px;
+}
+.carousel-caption h3,
+.carousel-caption p {
+  background-color: rgb(177, 23, 201); /* translucent pink */
+  padding: 10px;
+  object-fit: 50vh ;
+
+ 
+}
+
+.card:hover {
+  transform: scale(1.03);
+  transition: 0.3s ease-in-out;
+}
+.btn-outline-primary:hover {
+  background-color: var(--bs-primary);
+  color: #fff;
+  border-color: var(--bs-primary);
+}
+
+.nav-link.active {
+  color: var(--bs-warning) !important;
+  font-weight: 600;
+}
+
+.same-size-img {
+  width: 400px;       /* Desired width */
+  height: 400px;      /* Desired height */
+    /* Prevents stretching/squishing */
+  object-position: center; /* Optional: keeps the center of the image visible */
+}
+.nav-same-size{
+  width: 100rem ;
+  height : 35rem ;
+  
+}
+
+
+
+form {
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.modal-content {
+  border-radius: 12px;
+}
+
+.btn-primary {
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  transform: scale(1.05);
+  background-color: #c2185b;
+}
+
+.card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* Footer */
+footer {
+  background-color: var(--bs-secondary);
+}
+
+
